@@ -167,16 +167,7 @@ npm run dev
 
 Open **http://localhost:3000**, paste a repo, and bury it.
 
-### Environment variables
 
-| Variable | Purpose | Default |
-| --- | --- | --- |
-| `GITHUB_TOKEN` | Raises the GitHub API limit from 60 to 5,000 requests per hour. Server-side only. | *(none)* |
-| `OLLAMA_URL` | Where Ollama is listening | `http://localhost:11434` |
-| `EPITAPH_MODEL` | The Gemma model tag to use | `gemma4:e4b` |
-| `NEXT_PUBLIC_SITE_URL` | Base URL used for share links and card images | `http://localhost:3000` |
-
-> ☠️ **Never commit `.env.local`.** The token should stay on the server and never reach the browser.
 
 ### 🕸️ If the model is asleep
 
