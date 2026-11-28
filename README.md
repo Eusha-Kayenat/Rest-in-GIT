@@ -63,15 +63,6 @@ The real last words are often funnier, or sadder, than anything we could invent.
 
 ---
 
-## 👻 Sightings
-
-> Replace these placeholders with real screenshots after your first burial.
-
-| The Gates (Home) | The Headstone (Result) | The Graveyard |
-| --- | --- | --- |
-| ![Home](docs/screenshots/home.png) | ![Result](docs/screenshots/result.png) | ![Graveyard](docs/screenshots/graveyard.png) |
-
----
 
 ## 🕯️ Features
 
