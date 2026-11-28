@@ -273,6 +273,4 @@ last-words categories, and better mobile layouts.
 
 *Your last commit was `wip`. We remember.*
 
-**Made with 🖤, 🕯️ and far too many open issues.**
-
 </div>
