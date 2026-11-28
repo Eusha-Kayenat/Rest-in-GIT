@@ -235,7 +235,7 @@ and *Día de los Muertos* spirit: remembering the things that came before us.
 
 ---
 
-## 🧟 Contributing
+## Contributing
 
 Dead code can still be brought back to life, and so can this repo.
 
